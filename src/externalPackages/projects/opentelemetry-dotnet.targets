@@ -76,20 +76,24 @@
     <Exec Command="&quot;$(DotNetTool)&quot; restore /bl:$(ArtifactsLogRepoDir)restore_Otlp.binlog $(OTelOtlpProject) $(CommonBuildArgs)"
           EnvironmentVariables="@(EnvironmentVariables)"
           WorkingDirectory="$(ProjectDirectory)"
+          Condition="'$(SkipUnreferencedOpenTelemetryExporters)' != 'true'"
           IgnoreStandardErrorWarningFormat="true" />
     <Exec Command="&quot;$(DotNetTool)&quot; pack /bl:$(ArtifactsLogRepoDir)pack_Otlp.binlog $(OTelOtlpProject) $(PackArgs)"
           EnvironmentVariables="@(EnvironmentVariables)"
           WorkingDirectory="$(ProjectDirectory)"
+          Condition="'$(SkipUnreferencedOpenTelemetryExporters)' != 'true'"
           IgnoreStandardErrorWarningFormat="true" />
 
     <!-- 5. OpenTelemetry.Exporter.InMemory -->
     <Exec Command="&quot;$(DotNetTool)&quot; restore /bl:$(ArtifactsLogRepoDir)restore_InMemory.binlog $(OTelInMemoryProject) $(CommonBuildArgs)"
           EnvironmentVariables="@(EnvironmentVariables)"
           WorkingDirectory="$(ProjectDirectory)"
+          Condition="'$(SkipUnreferencedOpenTelemetryExporters)' != 'true'"
           IgnoreStandardErrorWarningFormat="true" />
     <Exec Command="&quot;$(DotNetTool)&quot; pack /bl:$(ArtifactsLogRepoDir)pack_InMemory.binlog $(OTelInMemoryProject) $(PackArgs)"
           EnvironmentVariables="@(EnvironmentVariables)"
           WorkingDirectory="$(ProjectDirectory)"
+          Condition="'$(SkipUnreferencedOpenTelemetryExporters)' != 'true'"
           IgnoreStandardErrorWarningFormat="true" />
   </Target>
 

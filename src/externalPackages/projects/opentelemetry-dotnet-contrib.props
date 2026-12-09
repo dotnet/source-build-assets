@@ -28,21 +28,12 @@
     <OpenTelemetryDotNetContribRuntimeFileVersionRevision>1029</OpenTelemetryDotNetContribRuntimeFileVersionRevision>
     <!-- AssemblyVersion of MSFT-shipped OpenTelemetry.Instrumentation.Runtime 1.15.1. -->
     <OpenTelemetryDotNetContribRuntimeAssemblyVersionOverride>1.15.1.1029</OpenTelemetryDotNetContribRuntimeAssemblyVersionOverride>
-    <!-- OpenTelemetry.PersistentStorage.Abstractions and OpenTelemetry.PersistentStorage.FileSystem are
-         released together from a single PersistentStorage-<version> tag, so they share a ReleaseVersion and
-         BuildNumber, and both build as 1.1.0. The pinned submodule commit is the Instrumentation.Http-1.16.0
-         tag (0f4a234), which is newer than the PersistentStorage-1.1.0 tag. Relative to that release the
-         Abstractions sources are unchanged (only the upstream PackageValidationBaselineVersion differs), while
-         FileSystem carries one post-1.1.0 internal change in FileBlobProvider.cs (added Guard.ThrowIfNull null
-         checks) that does not alter the public API surface, so it still validates against and versions as 1.1.0. -->
+    <!-- The pinned submodule commit is newer than PersistentStorage-1.1.0, but the Abstractions sources
+         changed only in PackageValidationBaselineVersion. -->
     <!-- BuildNumber from MSFT-shipped OpenTelemetry.PersistentStorage.Abstractions release (tag PersistentStorage-1.1.0). -->
     <OpenTelemetryDotNetContribPersistentStorageAbstractionsFileVersionRevision>1067</OpenTelemetryDotNetContribPersistentStorageAbstractionsFileVersionRevision>
     <!-- AssemblyVersion of MSFT-shipped OpenTelemetry.PersistentStorage.Abstractions 1.1.0. -->
     <OpenTelemetryDotNetContribPersistentStorageAbstractionsAssemblyVersionOverride>1.1.0.1067</OpenTelemetryDotNetContribPersistentStorageAbstractionsAssemblyVersionOverride>
-    <!-- BuildNumber from MSFT-shipped OpenTelemetry.PersistentStorage.FileSystem release (tag PersistentStorage-1.1.0). -->
-    <OpenTelemetryDotNetContribPersistentStorageFileSystemFileVersionRevision>1067</OpenTelemetryDotNetContribPersistentStorageFileSystemFileVersionRevision>
-    <!-- AssemblyVersion of MSFT-shipped OpenTelemetry.PersistentStorage.FileSystem 1.1.0. -->
-    <OpenTelemetryDotNetContribPersistentStorageFileSystemAssemblyVersionOverride>1.1.0.1067</OpenTelemetryDotNetContribPersistentStorageFileSystemAssemblyVersionOverride>
   </PropertyGroup>
 
   <ItemGroup>
@@ -62,11 +53,6 @@
       <FileVersionRevisionProperty>OpenTelemetryDotNetContribPersistentStorageAbstractionsFileVersionRevision</FileVersionRevisionProperty>
       <AssemblyVersionOverrideProperty>OpenTelemetryDotNetContribPersistentStorageAbstractionsAssemblyVersionOverride</AssemblyVersionOverrideProperty>
       <ReleaseVersionProperty>OpenTelemetryDotNetContribPersistentStorageAbstractionsReleaseVersion</ReleaseVersionProperty>
-    </FileVersionValidationPackage>
-    <FileVersionValidationPackage Include="OpenTelemetry.PersistentStorage.FileSystem">
-      <FileVersionRevisionProperty>OpenTelemetryDotNetContribPersistentStorageFileSystemFileVersionRevision</FileVersionRevisionProperty>
-      <AssemblyVersionOverrideProperty>OpenTelemetryDotNetContribPersistentStorageFileSystemAssemblyVersionOverride</AssemblyVersionOverrideProperty>
-      <ReleaseVersionProperty>OpenTelemetryDotNetContribPersistentStorageFileSystemReleaseVersion</ReleaseVersionProperty>
     </FileVersionValidationPackage>
   </ItemGroup>
 
