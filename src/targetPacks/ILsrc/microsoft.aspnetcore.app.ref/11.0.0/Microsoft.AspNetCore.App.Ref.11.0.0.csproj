@@ -1,0 +1,145 @@
+<Project Sdk="Microsoft.Build.NoTargets">
+
+  <PropertyGroup>
+    <PackageId>Microsoft.AspNetCore.App.Ref</PackageId>
+    <TargetFrameworks>net11.0</TargetFrameworks>
+    <PackageVersion>11.0.0</PackageVersion>
+    <AssemblyName>Microsoft.AspNetCore.App.Ref</AssemblyName>
+    <BuildOutputTargetFolder>ref</BuildOutputTargetFolder>
+    <StrongNameKeyId>MicrosoftAspNetCore</StrongNameKeyId>
+    <Serviceable>true</Serviceable>
+    <Description>Shared Framework for hosting of Microsoft ASP.NET Core applications. It is open source, cross-platform and is supported by Microsoft. We hope you enjoy using it! If you do, please consider joining the active community of developers that are contributing to the project on GitHub (https://github.com/dotnet/dotnet). We happily accept issues and PRs.</Description>
+    <PackageProjectUrl>https://asp.net/</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>aspnetcore targeting-pack</PackageTags>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+    <PackageType>DotnetPlatform</PackageType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="data/FrameworkList.xml" Pack="true" PackagePath="data" />
+    <None Include="data/PackageOverrides.txt" Pack="true" PackagePath="data" />
+    <None Include="data/PlatformManifest.txt" Pack="true" PackagePath="data" />
+    <None Include="LICENSE.txt" Pack="true" PackagePath="" />
+    <None Include="Microsoft.AspNetCore.App.versions.txt" Pack="true" PackagePath="" />
+    <None Include="ref/net11.0/Microsoft.CSharp.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Caching.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Configuration.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Diagnostics.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.FileProviders.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Hosting.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Logging.Abstractions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Options.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Extensions.Validation.ValidationsGenerator.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.VisualBasic.Core.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Win32.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/Microsoft.Win32.Registry.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Collections.Concurrent.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Collections.Immutable.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Collections.NonGeneric.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Collections.Specialized.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Collections.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.ComponentModel.Annotations.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.ComponentModel.EventBasedAsync.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.ComponentModel.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.ComponentModel.TypeConverter.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.ComponentModel.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Console.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Data.Common.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.Contracts.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.DiagnosticSource.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.FileVersionInfo.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.Process.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.StackTrace.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.TextWriterTraceListener.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.TraceSource.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Diagnostics.Tracing.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Drawing.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Formats.Asn1.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Formats.Tar.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.Compression.Brotli.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.Compression.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.Compression.ZipFile.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.FileSystem.AccessControl.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.FileSystem.DriveInfo.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.FileSystem.Watcher.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.IsolatedStorage.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.MemoryMappedFiles.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.Pipelines.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.Pipes.AccessControl.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.IO.Pipes.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Linq.AsyncEnumerable.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Linq.Expressions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Linq.Parallel.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Linq.Queryable.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Linq.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Memory.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Http.Json.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Http.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.HttpListener.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Mail.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.NameResolution.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.NetworkInformation.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Ping.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Quic.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Requests.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Security.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.ServerSentEvents.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.Sockets.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.WebClient.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.WebHeaderCollection.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.WebProxy.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.WebSockets.Client.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Net.WebSockets.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Numerics.Vectors.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.ObjectModel.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.DispatchProxy.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.Emit.ILGeneration.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.Emit.Lightweight.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.Emit.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.Metadata.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Reflection.TypeExtensions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Resources.Writer.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.CompilerServices.VisualC.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.InteropServices.JavaScript.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.InteropServices.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Intrinsics.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Loader.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Numerics.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Serialization.Formatters.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Serialization.Json.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Serialization.Primitives.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.Serialization.Xml.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Runtime.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Security.AccessControl.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Security.Claims.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Security.Cryptography.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Security.Principal.Windows.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Text.Encoding.CodePages.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Text.Encoding.Extensions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Text.Encodings.Web.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Text.Json.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Text.RegularExpressions.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.AccessControl.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.Channels.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.Overlapped.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.Tasks.Dataflow.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.Tasks.Parallel.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.Thread.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.ThreadPool.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Threading.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Transactions.Local.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Web.HttpUtility.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Xml.ReaderWriter.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Xml.XDocument.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Xml.XmlSerializer.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Xml.XPath.XDocument.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="ref/net11.0/System.Xml.XPath.xml" Pack="true" PackagePath="ref/net11.0" />
+    <None Include="THIRD-PARTY-NOTICES.TXT" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>
