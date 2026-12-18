@@ -7,6 +7,8 @@
   <PropertyGroup>
     <SourceRevisionId>611868a27afda59761da60b98610f8d3b85497dc</SourceRevisionId>
     <OpenTelemetryReleaseVersion>$(OpenTelemetryDotNetReleaseVersion)</OpenTelemetryReleaseVersion>
+    <!-- These 1.16.0 exporters are unreferenced; the 1.18.0 project still builds its exporters. -->
+    <SkipUnreferencedOpenTelemetryExporters>true</SkipUnreferencedOpenTelemetryExporters>
   </PropertyGroup>
 
   <Import Project="$(MSBuildThisFileDirectory)opentelemetry-dotnet.targets" />
