@@ -3,7 +3,7 @@
   <PropertyGroup>
     <GlobalJsonFile>$(ProjectDirectory)global.json</GlobalJsonFile>
     <PackagesOutput>$(ProjectDirectory)pack/</PackagesOutput>
-    <SourceRevisionId>b1cc2abbcdbfc6abee22fefbc5a62d166bcc5cca</SourceRevisionId>
+    <SourceRevisionId>1f37753f9b47ceafc9081e7695b902303ba715af</SourceRevisionId>
 
     <DotNetToolArgs>/p:Configuration=$(Configuration)</DotNetToolArgs>
     <DotNetToolArgs>$(DotNetToolArgs) /p:TargetFrameworks=$(NetCurrent)</DotNetToolArgs>
