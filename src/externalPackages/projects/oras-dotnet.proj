@@ -8,8 +8,12 @@
     <DotNetToolArgs>/p:Configuration=$(Configuration)</DotNetToolArgs>
     <DotNetToolArgs>$(DotNetToolArgs) /p:TargetFrameworks=$(NetCurrent)</DotNetToolArgs>
     <DotNetToolArgs>$(DotNetToolArgs) /p:DotNetBuildSourceOnly=true</DotNetToolArgs>
+    <DotNetToolArgs>$(DotNetToolArgs) /p:Version=$(OrasDotnetReleaseVersion)</DotNetToolArgs>
     <DotNetToolArgs>$(DotNetToolArgs) /p:PackageVersion=$(OrasDotnetReleaseVersion)</DotNetToolArgs>
     <DotNetToolArgs>$(DotNetToolArgs) /p:GeneratePackageOnBuild=false</DotNetToolArgs>
+    <DotNetToolArgs>$(DotNetToolArgs) /p:TreatWarningsAsErrors=false</DotNetToolArgs>
+    <DotNetToolArgs>$(DotNetToolArgs) /p:EnforceCodeStyleInBuild=false</DotNetToolArgs>
+    <DotNetToolArgs>$(DotNetToolArgs) /p:NuGetAudit=false</DotNetToolArgs>
 
     <BuildCommand>&quot;$(DotNetTool)&quot; pack &quot;$(ProjectDirectory)src/OrasProject.Oras/OrasProject.Oras.csproj&quot; --output &quot;$(PackagesOutput)&quot; /bl:$(ArtifactsLogRepoDir)build.binlog $(DotNetToolArgs)</BuildCommand>
   </PropertyGroup>

@@ -18,8 +18,6 @@
          as external packages (which includes newtonsoft.json) build last. -->
     <NewtonsoftJsonBootstrapVersion>13.0.4</NewtonsoftJsonBootstrapVersion>
 
-    <OrasDotnetReleaseVersion>0.10.0</OrasDotnetReleaseVersion>
-
     <Antlr4Version>4.13.1</Antlr4Version>
     <AntiSSRFReleaseVersion>1.0.0</AntiSSRFReleaseVersion>
     <AzureActiveDirectoryIdentityModelExtensionsForDotNetReleaseVersion>8.19.2</AzureActiveDirectoryIdentityModelExtensionsForDotNetReleaseVersion>
@@ -36,6 +34,7 @@
     <OpenTelemetryDotNetContribRuntimeReleaseVersion>1.15.1</OpenTelemetryDotNetContribRuntimeReleaseVersion>
     <OpenTelemetryDotNetContribPersistentStorageAbstractionsReleaseVersion>1.1.0</OpenTelemetryDotNetContribPersistentStorageAbstractionsReleaseVersion>
     <OpenTelemetryDotNetContribPersistentStorageFileSystemReleaseVersion>1.1.0</OpenTelemetryDotNetContribPersistentStorageFileSystemReleaseVersion>
+    <OrasDotnetReleaseVersion>0.10.0</OrasDotnetReleaseVersion>
   </PropertyGroup>
 
   <PropertyGroup>
