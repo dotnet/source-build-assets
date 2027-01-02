@@ -26,7 +26,7 @@
     <DotNetToolArgs>$(DotNetToolArgs) /p:InformationalVersion=$(InformationalVersionOverride)</DotNetToolArgs>
     <DotNetToolArgs>$(DotNetToolArgs) /p:PackageVersion=$(VsSolutionPersistenceReleaseVersion)</DotNetToolArgs>
 
-    <BuildCommand>$(DotNetTool) pack $(SlnPersistenceProjectPath) /bl:$(ArtifactsLogRepoDir)build.binlog $(DotNetToolArgs)</BuildCommand>
+    <BuildCommand>&quot;$(DotNetTool)&quot; pack $(SlnPersistenceProjectPath) /bl:$(ArtifactsLogRepoDir)build.binlog $(DotNetToolArgs)</BuildCommand>
     <SourceRevisionId>19c3ca7dc997dba2b3a86f6c666e9f717f34c8fe</SourceRevisionId>
   </PropertyGroup>
 
